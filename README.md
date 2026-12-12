@@ -26,3 +26,5 @@
 ## 📫 Contact
 
 jubranp@gmail.com
+
+Portfolio: [Nathan's Portfolio (Notion)](https://joyous-language-0c2.notion.site/Nathan-s-Portfolio-3cee0612b78581c3abd2dbff699c36da)
